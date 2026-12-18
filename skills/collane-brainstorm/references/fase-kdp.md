@@ -35,12 +35,14 @@ come `strada: 5e`:
   regole**, e il libro si gioca per intero anche senza;
 - il libro non usa il marchio Brancalonia in copertina né nel titolo, e nel colofone dice che
   non è affiliato né approvato da Acheron Games;
-- il mondo è picaresco all'italiana, con nomi e luoghi nostri al posto di quelli riservati
-  (Regno di Taglia, Penumbria, santi e fazioni del manuale, razze e classi proprie).
+- il mondo è picaresco all'italiana e resta generico: si dice **«il Regno»**, senza altro nome,
+  al posto del Regno di Taglia e di Penumbria; i **santi sono inventati da noi** (nome, difetto,
+  bestemmia propria) e si registrano in `kdp/differenze.md` perché restino gli stessi in tutti i
+  libri; razze e classi proprie del manuale diventano quelle del SRD.
 
-Sulla copertina, al posto del marchio, una dicitura chiara sul sistema: per esempio
+Sulla copertina, al posto del marchio, la dicitura scelta dall'autore:
 «*Avventura compatibile con la quinta edizione, per canaglie di 3° e 4° livello in un mondo
-picaresco e rocambolesco*». La frase esatta la approva l'autore per ogni libro.
+picaresco e rocambolesco*» (il livello si adatta al libro).
 
 Le altre due strade restano possibili per libri futuri: **licenza** (si chiede ad Acheron e il
 testo resta quasi com'è) e **regole nostre** (meccaniche inventate da noi al posto di quelle
