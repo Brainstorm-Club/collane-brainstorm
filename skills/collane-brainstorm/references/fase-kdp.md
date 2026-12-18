@@ -23,20 +23,33 @@ Lo studio sui diritti del dicembre 2026 dice (non è un parere legale: per una l
   vengono da Ignoranza Eroica, che ne tiene i diritti.
 
 I fascicoli del club usano tutte queste cose, perché sono materiale gratuito dei giocatori. Per
-venderli, l'autore deve scegliere fra due strade, e **la scelta è sua**:
+venderli, l'autore ha scelto (18 dicembre 2026) la strada **`5e`**, scritta in `kdp/meta.yaml`
+come `strada: 5e`:
 
-| strada | che cosa succede al testo |
-|---|---|
-| **licenza** | si chiede ad Acheron; il testo resta quasi com'è, con il marchio e i crediti che l'accordo dice |
-| **regole nostre** | ogni meccanica riservata si sostituisce con una nostra o con una del SRD, ogni nome riservato con uno inventato; resta «in stile picaresco» e «compatibile con la quinta edizione» |
+- **le meccaniche sono quelle della 5E (SRD)**: ogni regola propria di Brancalonia nel testo
+  (Malefatte, Taglia, Rissa, Sbraco, Covo) si sostituisce con una meccanica del SRD che faccia lo
+  stesso lavoro al tavolo, o con una conseguenza narrativa, o si toglie dove la scena regge senza;
+- **il manuale di Brancalonia si può citare per nome**, come riferimento facoltativo per chi lo
+  possiede, in un riquadro a parte: «*Se giocate con Brancalonia*: qui vale la Rissa, *Manuale
+  di Ambientazione*, p. 51». Il riquadro dice dove guardare, **non riporta e non riassume le
+  regole**, e il libro si gioca per intero anche senza;
+- il libro non usa il marchio Brancalonia in copertina né nel titolo, e nel colofone dice che
+  non è affiliato né approvato da Acheron Games;
+- il mondo è picaresco all'italiana, con nomi e luoghi nostri al posto di quelli riservati
+  (Regno di Taglia, Penumbria, santi e fazioni del manuale, razze e classi proprie).
 
-Finché la scelta non è scritta in `kdp/meta.yaml` (`strada: licenza` o `strada: regole-nostre`),
-si può impaginare una **prova** per vedere formato e pagine, ma non si scrivono metadati per la
-vendita e non si prepara niente da caricare.
+Sulla copertina, al posto del marchio, una dicitura chiara sul sistema: per esempio
+«*Avventura compatibile con la quinta edizione, per canaglie di 3° e 4° livello in un mondo
+picaresco e rocambolesco*». La frase esatta la approva l'autore per ogni libro.
+
+Le altre due strade restano possibili per libri futuri: **licenza** (si chiede ad Acheron e il
+testo resta quasi com'è) e **regole nostre** (meccaniche inventate da noi al posto di quelle
+riservate). Finché `strada:` non è scritto in `kdp/meta.yaml`, si impagina solo una **prova**:
+niente metadati per la vendita e niente file da caricare.
 
 ### Il censimento, prima di toccare il testo
 
-Con la strada `regole-nostre`, si parte da un elenco misurato, non da una lettura:
+Con le strade `5e` e `regole-nostre`, si parte da un elenco misurato, non da una lettura:
 
 ```bash
 grep -n -i -E "brancalonia|acheron|regno di taglia|penumbria|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian" <slug>.md
@@ -51,8 +64,9 @@ game design, non correzione di bozze. Una meccanica nuova deve fare lo stesso la
 nome. Dove una scena regge senza la meccanica, toglierla è una strada legittima.
 
 I rimandi ai manuali dell'editore con la pagina («*Manuale di Ambientazione*, pp. 51–56») non
-possono restare: il lettore di un libro in vendita deve poter giocare con **questo libro e le
-regole del SRD**, e basta.
+possono restare nel testo di gioco: il lettore deve poter giocare con **questo libro e le regole
+del SRD**, e basta. Con la strada `5e` si spostano nei riquadri «Se giocate con Brancalonia»,
+come rimandi e non come regole.
 
 ## 2. Dove vive
 
@@ -81,7 +95,7 @@ registrata è un errore.
   «compatibile con la quinta edizione», mai il nome di un prodotto Wizards of the Coast.
 - **Contesto**: due-quattro pagine per chi non ha mai giocato in questo mondo: tono, luoghi, chi
   comanda, come si muore. Con la strada `regole-nostre` è il posto dove vivono anche le regole
-  nostre che sostituiscono quelle riservate.
+  nostre o del SRD che sostituiscono quelle riservate.
 - **Blocchi statistiche** completi nel formato del SRD per ogni PNG che combatte, e scheda breve
   per chi parla soltanto (che cosa vuole, che cosa sa, che CD per convincerlo). I numeri si
   **ricalcolano con uno script** prima della revisione: modificatore = (punteggio − 10) // 2;
@@ -110,7 +124,7 @@ python3 ${CLAUDE_PLUGIN_ROOT}/scripts/controlla_kdp.py \
   brancalonia/avventure/<slug>/kdp/<slug>-kdp.pdf brancalonia/avventure/<slug>/kdp/<slug>-copertina.pdf
 ```
 
-Con la strada `regole-nostre` non si passa `--tema brancalonia`: il suo piè di pagina nomina
+Con le strade `5e` e `regole-nostre` non si passa `--tema brancalonia`: il suo piè di pagina nomina
 l'editore. In `kdp-a5` il piè di pagina è comunque solo il numero.
 
 Da sapere prima di cominciare:

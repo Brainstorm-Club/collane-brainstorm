@@ -47,8 +47,8 @@ Per la fase **`personaggi`** (anagrafe, evoluzione, ritratti) segui il comando d
 - La **pagina dell'autore** cambia a ogni libro (innesto nuovo su `assets/autore.md`).
 - In `brancalonia/avventure/` ci sono i **fascicoli giocabili**: è un lavoro diverso,
   fase `fascicolo`, con i suoi quattro principi.
-- Un fascicolo da **vendere su Amazon** (tascabile A5) passa dalla fase `kdp`: prima di tutto la
-  scelta fra licenza di Acheron e regole nostre, perché marchio, Malefatte e Taglia non si vendono.
+- Un fascicolo da **vendere su Amazon** (tascabile A5) passa dalla fase `kdp`: meccaniche della 5E,
+  il manuale di Brancalonia solo citato in riquadri facoltativi, niente marchio in copertina.
 
 ## Sempre
 
