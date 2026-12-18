@@ -91,6 +91,8 @@ registrata è un errore.
 
 ## 3. Che cosa si aggiunge rispetto al fascicolo
 
+- **Autore**: per i tascabili di Brancalonia si firma sempre **Nanoc Orabrabli**, lo pseudonimo
+  della collana: in copertina, sul dorso, nel frontespizio, nel colofone e nel campo autore di KDP.
 - **Colofone da libro**: titolo, autore, «Prima edizione, <anno>», copyright, ISBN (o «ISBN
   assegnato da KDP»), crediti delle illustrazioni, l'attribuzione del SRD con il testo esatto
   della traduzione italiana (la stessa di `dnd-companion/DATA-SOURCES.md`), e la dicitura
