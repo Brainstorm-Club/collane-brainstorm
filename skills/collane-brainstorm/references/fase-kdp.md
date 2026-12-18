@@ -19,7 +19,8 @@ Lo studio sui diritti del dicembre 2026 dice (non è un parere legale: per una l
   santi e fazioni), le razze e le classi proprie (morgante, malebranche, marionetta, benandante,
   miracolaro, scaramante e le altre), e le regole proprie: **Malefatte, Taglia, Cricca, Rissa,
   Sbraco, Covo**, il Condottiero come nome del master. Acheron non concede licenze a terzi come
-  prassi: una licenza si chiede caso per caso.
+  prassi: una licenza si chiede caso per caso (games@acheron.it). Il Regno di Taglia e Penumbria
+  vengono da Ignoranza Eroica, che ne tiene i diritti.
 
 I fascicoli del club usano tutte queste cose, perché sono materiale gratuito dei giocatori. Per
 venderli, l'autore deve scegliere fra due strade, e **la scelta è sua**:
@@ -38,7 +39,7 @@ vendita e non si prepara niente da caricare.
 Con la strada `regole-nostre`, si parte da un elenco misurato, non da una lettura:
 
 ```bash
-grep -n -i -E "brancalonia|acheron|regno di taglia|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian" <slug>.md
+grep -n -i -E "brancalonia|acheron|regno di taglia|penumbria|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian" <slug>.md
 ```
 
 Ogni riga diventa una voce di `kdp/differenze.md` con: dove sta, che cosa c'è, che cosa la
