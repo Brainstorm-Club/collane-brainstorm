@@ -54,6 +54,7 @@ Ogni comando prende una **fase**:
 /brainstormclub:dark-heresy epub miniera
 /brainstormclub:korvaal sito origini
 /brainstormclub:brancalonia fascicolo
+/brainstormclub:brancalonia kdp voce-nella-stalla
 ```
 
 | fase | che cosa fa |
@@ -67,6 +68,7 @@ Ogni comando prende una **fase**:
 | `epub` | pre-build (firma compresa), build, verifica dell'uscita |
 | `sito` | porta un volume finito sulle pagine di lettura (il caricamento FTP resta a mano) |
 | `fascicolo` | avventure, bestiari e manuali da tavolo, impaginati in PDF |
+| `kdp` | un fascicolo diventa un tascabile A5 in bianco e nero da vendere su Amazon KDP |
 
 ## Che cosa c'è dentro
 
@@ -84,6 +86,7 @@ plugin-collane/
     ├── stato.py                panoramica della pipeline
     ├── controlla_volume.py     pre-build: firma, note orfane, manifest, prefissi, meta, spie di bozza
     ├── controlla_copertina.py  formato, 2:3, risoluzione, peso, tetto di 3 MB dell'EPUB
+    ├── controlla_kdp.py        tascabile KDP: formato A5, pagine, dorso, font incorporati, dpi
     ├── personaggi.py           anagrafe: ordine della storia, apparizioni, morti, ritratti scaduti, indice, prompt
     ├── log_nuovi.py            log senza racconto o cambiati dopo
     ├── sentinella_sito.py      sito locale contro dominio: EPUB, sitemap, pagine interne

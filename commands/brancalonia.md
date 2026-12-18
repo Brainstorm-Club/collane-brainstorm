@@ -1,6 +1,6 @@
 ---
 description: Regno di Taglia (Brancalonia (Acheron Games)) — pipeline della collana: log, racconto, revisione, copertina, EPUB, sito.
-argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo] [volume]"
+argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo|kdp] [volume]"
 ---
 
 # Regno di Taglia
@@ -47,6 +47,8 @@ Per la fase **`personaggi`** (anagrafe, evoluzione, ritratti) segui il comando d
 - La **pagina dell'autore** cambia a ogni libro (innesto nuovo su `assets/autore.md`).
 - In `brancalonia/avventure/` ci sono i **fascicoli giocabili**: è un lavoro diverso,
   fase `fascicolo`, con i suoi quattro principi.
+- Un fascicolo da **vendere su Amazon** (tascabile A5) passa dalla fase `kdp`: prima di tutto la
+  scelta fra licenza di Acheron e regole nostre, perché marchio, Malefatte e Taglia non si vendono.
 
 ## Sempre
 

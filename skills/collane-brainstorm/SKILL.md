@@ -1,6 +1,6 @@
 ---
 name: collane-brainstorm
-description: Pipeline delle collane narrative del Brainstorm Club — dai log di gioco al racconto, ai tre revisori, al prompt di copertina, all'EPUB, alla pagina del sito. Usala quando si lavora a Brancalonia, al ciclo di Korvaal, ad ACTA HERETICA (Dark Heresy), a Tiro Salvezza (dnd-jr), ai Codici del Silenzio (Apocalisse), al Dossier Scavengers (Heroes Unlimited), o ai fascicoli giocabili impaginati con impaginatore/. Trigger: leggere un log, proporre un racconto, schede e anagrafe dei personaggi, ritratto di un personaggio, revisione in tre passate, prompt copertina, controllare una copertina, build EPUB, pubblicare sul sito, stato di una collana.
+description: Pipeline delle collane narrative del Brainstorm Club — dai log di gioco al racconto, ai tre revisori, al prompt di copertina, all'EPUB, alla pagina del sito. Usala quando si lavora a Brancalonia, al ciclo di Korvaal, ad ACTA HERETICA (Dark Heresy), a Tiro Salvezza (dnd-jr), ai Codici del Silenzio (Apocalisse), al Dossier Scavengers (Heroes Unlimited), o ai fascicoli giocabili impaginati con impaginatore/, anche come tascabili A5 da vendere su Amazon KDP. Trigger: leggere un log, proporre un racconto, schede e anagrafe dei personaggi, ritratto di un personaggio, revisione in tre passate, prompt copertina, controllare una copertina, build EPUB, pubblicare sul sito, stato di una collana.
 ---
 
 # Collane del Brainstorm Club
@@ -71,6 +71,7 @@ Ogni comando apre su una fase. Carica la reference della fase, non tutte.
 | `epub` | pre-build, build, verifica dell'uscita | `references/fase-epub.md` |
 | `sito` | portare un volume finito sulle pagine di lettura | `references/fase-sito.md` |
 | `fascicolo` | avventure, bestiari, manuali da tavolo impaginati in PDF | `references/fase-fascicolo.md` |
+| `kdp` | un fascicolo diventa un tascabile A5 in bianco e nero per Amazon KDP: diritti, edizione, interno, copertina intera, metadati | `references/fase-kdp.md` |
 | `stato` | dove si è fermata la pipeline, per collana | `scripts/stato.py` |
 
 Il patto (`references/patto.md`) vale in tutte: la riga d'intento all'apertura, le verifiche
@@ -136,6 +137,7 @@ python3 ${CLAUDE_PLUGIN_ROOT}/scripts/personaggi.py . heroes prompt darko       
 python3 ${CLAUDE_PLUGIN_ROOT}/scripts/log_nuovi.py .                                    # log senza racconto o cambiati
 python3 ${CLAUDE_PLUGIN_ROOT}/scripts/sentinella_sito.py .                              # sito locale vs dominio
 python3 ${CLAUDE_PLUGIN_ROOT}/scripts/nuova_collana.py . scheda.json --prova             # scheletro di collana
+python3 ${CLAUDE_PLUGIN_ROOT}/scripts/controlla_kdp.py interno.pdf copertina.pdf          # tascabile KDP: formato, dorso, font, dpi
 ```
 
 Misurano, non giudicano (`personaggi.py` scrive solo `nuovo` — uno scheletro, mai sopra una scheda esistente — e `INDICE.md`, dichiarato generato): quello che c'è *dentro* la copertina o dentro la prosa lo guardi tu.

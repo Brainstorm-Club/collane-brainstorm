@@ -1,6 +1,6 @@
 ---
 description: Terre Desolate — Codici del Silenzio (Apocalisse (Acheron)) — pipeline della collana: log, racconto, revisione, copertina, EPUB, sito.
-argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo] [volume]"
+argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo|kdp] [volume]"
 ---
 
 # Terre Desolate — Codici del Silenzio

@@ -1,0 +1,146 @@
+# Fase `kdp` — un fascicolo diventa un tascabile in vendita su Amazon
+
+Si parte da un fascicolo finito (`fase-fascicolo.md`) e si arriva a due PDF da caricare su Amazon
+KDP: l'**interno** in A5, bianco e nero, e la **copertina intera** (retro, dorso, fronte). Il
+caricamento, la copia di prova e la pubblicazione restano all'autore: KDP non ha un modo per farli
+da qui, e un libro in vendita è un passo che non si annulla.
+
+Vale tutto quello che vale per i fascicoli (i quattro principi, «sta in piedi da solo»), più una
+cosa nuova: **questo è un prodotto in vendita**, e le regole sui diritti cambiano.
+
+## 1. Prima di tutto, i diritti
+
+Lo studio sui diritti del dicembre 2026 dice (non è un parere legale: per una licenza o un dubbio vero si chiede a un avvocato):
+
+- **Liberi**: le regole del SRD 5.2.1 (e 5.1) sotto CC-BY-4.0, con l'attribuzione; la dicitura
+  «compatibile con la quinta edizione»; i nomi e i luoghi inventati da noi; il tono picaresco
+  all'italiana, che non è di nessuno.
+- **Riservati**: tutto Brancalonia. Il marchio, l'ambientazione (Regno di Taglia, i suoi luoghi,
+  santi e fazioni), le razze e le classi proprie (morgante, malebranche, marionetta, benandante,
+  miracolaro, scaramante e le altre), e le regole proprie: **Malefatte, Taglia, Cricca, Rissa,
+  Sbraco, Covo**, il Condottiero come nome del master. Acheron non concede licenze a terzi come
+  prassi: una licenza si chiede caso per caso.
+
+I fascicoli del club usano tutte queste cose, perché sono materiale gratuito dei giocatori. Per
+venderli, l'autore deve scegliere fra due strade, e **la scelta è sua**:
+
+| strada | che cosa succede al testo |
+|---|---|
+| **licenza** | si chiede ad Acheron; il testo resta quasi com'è, con il marchio e i crediti che l'accordo dice |
+| **regole nostre** | ogni meccanica riservata si sostituisce con una nostra o con una del SRD, ogni nome riservato con uno inventato; resta «in stile picaresco» e «compatibile con la quinta edizione» |
+
+Finché la scelta non è scritta in `kdp/meta.yaml` (`strada: licenza` o `strada: regole-nostre`),
+si può impaginare una **prova** per vedere formato e pagine, ma non si scrivono metadati per la
+vendita e non si prepara niente da caricare.
+
+### Il censimento, prima di toccare il testo
+
+Con la strada `regole-nostre`, si parte da un elenco misurato, non da una lettura:
+
+```bash
+grep -n -i -E "brancalonia|acheron|regno di taglia|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian" <slug>.md
+```
+
+Ogni riga diventa una voce di `kdp/differenze.md` con: dove sta, che cosa c'è, che cosa la
+sostituisce, perché. Alcune voci sono parole comuni dell'italiano (una «cricca» di ladri, una
+«rissa» all'osteria): restano, purché non siano la regola di Brancalonia con quel nome. Le
+sostituzioni di meccanica si **progettano con l'autore**, in modo socratico, una per volta: sono
+game design, non correzione di bozze. Una meccanica nuova deve fare lo stesso lavoro al tavolo
+(una Malefatta tiene il conto delle canagliate e prima o poi presenta il conto), non solo cambiare
+nome. Dove una scena regge senza la meccanica, toglierla è una strada legittima.
+
+I rimandi ai manuali dell'editore con la pagina («*Manuale di Ambientazione*, pp. 51–56») non
+possono restare: il lettore di un libro in vendita deve poter giocare con **questo libro e le
+regole del SRD**, e basta.
+
+## 2. Dove vive
+
+```
+brancalonia/avventure/<slug>/kdp/
+├── meta.yaml          strada, titolo, sottotitolo, autore, carta, firmato (lo scrive l'autore)
+├── <slug>-kdp.md      l'edizione in vendita
+├── differenze.md      ogni scarto dal fascicolo, col perché
+├── retro.txt          la quarta di copertina
+├── metadati.md        tutto quello che si scrive nel modulo KDP
+├── illustrazioni/     prompt.md + le immagini
+├── <slug>-kdp.pdf     interno
+└── <slug>-copertina.pdf (+ -guide.png)
+```
+
+**Il fascicolo resta la fonte.** L'edizione KDP è un'opera derivata e diversa per regole e nomi,
+quindi vive in un file suo; ma ogni correzione di trama o di lingua si fa **prima nel fascicolo** e
+poi si porta qui, e `differenze.md` dice esattamente che cosa diverge e perché. Una differenza non
+registrata è un errore.
+
+## 3. Che cosa si aggiunge rispetto al fascicolo
+
+- **Colofone da libro**: titolo, autore, «Prima edizione, <anno>», copyright, ISBN (o «ISBN
+  assegnato da KDP»), crediti delle illustrazioni, l'attribuzione del SRD con il testo esatto
+  della traduzione italiana (la stessa di `dnd-companion/DATA-SOURCES.md`), e la dicitura
+  «compatibile con la quinta edizione», mai il nome di un prodotto Wizards of the Coast.
+- **Contesto**: due-quattro pagine per chi non ha mai giocato in questo mondo: tono, luoghi, chi
+  comanda, come si muore. Con la strada `regole-nostre` è il posto dove vivono anche le regole
+  nostre che sostituiscono quelle riservate.
+- **Blocchi statistiche** completi nel formato del SRD per ogni PNG che combatte, e scheda breve
+  per chi parla soltanto (che cosa vuole, che cosa sa, che CD per convincerlo). I numeri si
+  **ricalcolano con uno script** prima della revisione: modificatore = (punteggio − 10) // 2;
+  bonus di competenza dal GS; tiro per colpire = modificatore + competenza; CD = 8 + competenza +
+  modificatore; PF medi = media dei dadi + COS × numero di dadi; GS confrontato con le tabelle del
+  SRD (scarto di più di 1: si segnala). Solo mostri, incantesimi e oggetti del SRD o nostri.
+- **Mappe** in SVG dentro `.mappa`, già leggibili in bianco e nero: solo nero, bianco e due grigi
+  pieni (20% e 50%), tratto da 0,25 pt in su, testo da 7 pt in su, griglia da 1,5 m per le mappe
+  tattiche, numeri richiamati nel testo.
+- **Illustrazioni**: tratto a china, alto contrasto, una per parte maggiore più i ritratti dei PNG
+  principali. Mai lo stile riconoscibile di un illustratore vivente o dei manuali dell'editore.
+  Si scrive il prompt in `illustrazioni/prompt.md` con il contenitore di stile della collana; se
+  la sessione ha uno strumento per generare immagini si generano, altrimenti ci si **ferma** e le
+  genera l'autore, come per le copertine. Si annota quali sono fatte con un'IA: KDP lo chiede.
+
+## 4. Impaginare
+
+```bash
+impaginatore/impagina.sh brancalonia/avventure/<slug>/kdp/<slug>-kdp.md --titolo "…" \
+  --tipo avventura --formato kdp-a5
+python3 impaginatore/copertina_kdp.py --interno brancalonia/avventure/<slug>/kdp/<slug>-kdp.pdf \
+  --fronte <immagine> --titolo "…" --sottotitolo "…" --autore "…" \
+  --retro brancalonia/avventure/<slug>/kdp/retro.txt --carta bianca \
+  --out brancalonia/avventure/<slug>/kdp/<slug>-copertina.pdf
+python3 ${CLAUDE_PLUGIN_ROOT}/scripts/controlla_kdp.py \
+  brancalonia/avventure/<slug>/kdp/<slug>-kdp.pdf brancalonia/avventure/<slug>/kdp/<slug>-copertina.pdf
+```
+
+Con la strada `regole-nostre` non si passa `--tema brancalonia`: il suo piè di pagina nomina
+l'editore. In `kdp-a5` il piè di pagina è comunque solo il numero.
+
+Da sapere prima di cominciare:
+
+- Un fascicolo A4 di 20-30 pagine diventa un A5 di 30-65. Sotto le 80 pagine KDP non stampa
+  niente sul dorso.
+- Il dorso dipende dal numero di pagine: **ogni volta che l'interno cambia, si rifà la copertina**.
+  `controlla_kdp.py` se ne accorge.
+- Le copertine fatte per l'EPUB e il sito sono troppo piccole: per l'A5 a 300 dpi il fronte vuole
+  almeno 1786 × 2556 px. `copertina_kdp.py` lo dice; la soluzione è rigenerare l'immagine più
+  grande, non ingrandirla.
+- La copertina KDP è sempre a colori, anche con l'interno in bianco e nero.
+
+## 5. Revisione e firma
+
+Dopo ogni modifica a `<slug>-kdp.md`, i **tre revisori** in ordine (`fase-revisione.md`). Il
+Redattore controlla anche che `differenze.md` spieghi ogni scarto dal fascicolo e che testo,
+blocchi statistiche e mappe dicano le stesse cose; il Correttore di bozze controlla la
+terminologia italiana del SRD.
+
+Prima di preparare i file da caricare, l'autore legge l'edizione per intero e scrive `firmato:`
+in `kdp/meta.yaml`. **Il modello non scrive mai quel campo.**
+
+## 6. Metadati e consegna
+
+`kdp/metadati.md`: titolo, sottotitolo, autore, descrizione (fino a 4.000 caratteri, senza marchi
+altrui), sette parole chiave, categorie, lingua, carta, finitura della copertina, ISBN, risposte
+alle domande di KDP sui contenuti generati con IA (testo, immagini), e una nota sul prezzo da
+calcolare col calcolatore dei costi di stampa di KDP.
+
+Alla fine si elencano all'autore i due PDF e i metadati, e gli si ricorda che il caricamento,
+l'ordine di una **copia di prova** e la pubblicazione li fa lui. Le misure KDP di questa fase sono
+di dicembre 2026: se il calcolatore di KDP dice altro, vince KDP, e si correggono `kdp-a5.css`,
+`copertina_kdp.py` e `controlla_kdp.py`.
