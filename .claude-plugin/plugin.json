@@ -1,7 +1,7 @@
 {
   "name": "brainstormclub",
   "description": "Pipeline delle collane narrative del Brainstorm Club: dai log di gioco al racconto, alla copertina, all'EPUB, al sito. Un comando per ogni campagna.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": {
     "name": "Brainstorm Club"
   },
@@ -10,7 +10,8 @@
     "epub",
     "narrativa",
     "brainstorm-club",
-    "pandoc"
+    "pandoc",
+    "kdp"
   ],
   "license": "MIT",
   "repository": "https://github.com/Brainstorm-Club/collane-brainstorm",

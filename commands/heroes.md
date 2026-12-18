@@ -1,6 +1,6 @@
 ---
 description: Dossier Scavengers — Heroes Unlimited (Palladium), Londra dopo l'«evento zero». Pipeline della collana: log, racconto, revisione, copertina, EPUB, sito.
-argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo] [volume]"
+argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo|kdp] [volume]"
 ---
 
 # Dossier Scavengers

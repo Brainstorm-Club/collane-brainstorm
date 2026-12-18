@@ -19,7 +19,7 @@ argument-hint: "[collana] (brancalonia|korvaal|dark-heresy|dnd-jr|apocalisse|her
 
 I comandi per lavorare davvero sono uno per collana:
 `/brainstormclub:brancalonia` · `/brainstormclub:korvaal` · `/brainstormclub:dark-heresy` · `/brainstormclub:dnd-jr` · `/brainstormclub:apocalisse` · `/brainstormclub:heroes`,
-ognuno con una fase: `log`, `racconto`, `revisione`, `copertina`, `epub`, `sito`, `fascicolo`, `stato`.
+ognuno con una fase: `log`, `racconto`, `revisione`, `copertina`, `epub`, `sito`, `fascicolo`, `kdp`, `stato`.
 Per i personaggi di una collana: `/brainstormclub:personaggi <collana>`.
 
 Ricorda: il sito si carica **via FTP a mano, dall'utente**. Una build non è una pubblicazione.

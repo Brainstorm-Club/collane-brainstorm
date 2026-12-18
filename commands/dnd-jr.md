@@ -1,6 +1,6 @@
 ---
 description: Tiro Salvezza — D&D 5ª ed. nel Vecchio Mondo di Warhammer, tavolo under 16. Pipeline della collana: log, racconto, revisione, copertina, EPUB, sito.
-argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo] [volume]"
+argument-hint: "[log|racconto|revisione|personaggi|copertina|epub|sito|stato|fascicolo|kdp] [volume]"
 ---
 
 # Tiro Salvezza
