@@ -44,6 +44,47 @@ Sulla copertina, al posto del marchio, la dicitura scelta dall'autore:
 «*Avventura compatibile con la quinta edizione, per canaglie di 3° e 4° livello in un mondo
 picaresco e rocambolesco*» (il livello si adatta al libro).
 
+### Il vocabolario già deciso
+
+Vale per tutti i libri della strada `5e`, perché il Regno resti lo stesso da un libro all'altro
+(decisioni dell'autore, 18 dicembre 2026; l'elenco completo per libro sta nei `kdp/differenze.md`):
+
+| nel fascicolo | nel libro |
+|---|---|
+| Regno di Taglia, Penumbria | il Regno |
+| Volturnia | il Meridione |
+| Apollonia | la capitale, senza nome (niente città vere come Napoli) |
+| Fischia, Sprucida, Versuvio | l'Isola, lo Scoglio; la Montagna senza nome |
+| Mar di Zaffiro | il mare |
+| Onorata Società, Cupola | la mala, con un nome generico |
+| San Nicolone, Santa Zitellona | **Sant'Alicio** (moltiplicò le alici), **Santa Maritella** (fa sposare le nipoti brutte) |
+| Condottiero | Master |
+| Cricca, Canaglie (regole) | cricca, canaglie, in minuscolo |
+| Volgare, Draconiano; draconiano | Comune; antico |
+| morgante, miracolaro, Dotata | omone o gigantessa, chierico, «ha un po' di magia nelle mani» |
+| gulo / guli, malombra | ghoul, «palla di ghoul», anima dannata, con scheda nostra |
+| Ciarpame Magico, Emeriticenza | oggetti magici, livello |
+
+Un santo nuovo si inventa con nome, difetto e miracolo, e si aggiunge qui.
+
+### La scazzottata al posto della Rissa
+
+La Rissa di Brancalonia (batoste, saccagnate, Marmaglia, Trofeo) diventa una **scazzottata** con
+le regole normali del combattimento: chi porta a 0 punti ferita un avversario in mischia lo
+stende privo di sensi invece di ucciderlo, come dice il regolamento base. Il testo dà:
+
+- una **tabellina** con CA, PF e un attacco a mani nude per ogni tipo di avversario (comparsa:
+  CA 10–12, PF 4–11, pugno +2/+3, 1 o 1d4+1; capo: due pugni +4/+5, 1d4+2/+3), ricavata dalle
+  caratteristiche del suo blocco statistiche se ce l'ha;
+- gli **oggetti di scena** con un effetto del SRD (avvelenato, accecato, trattenuto, 1d4 o 1d8
+  danni), ciascuno «una volta sola»;
+- una regola per **finire presto** (dopo tre round entra qualcuno, o ci si arrende a metà PF);
+- chi sfodera una lama trasforma la scazzottata in un combattimento vero;
+- il riquadro «Se giocate con Brancalonia» con Rissa pp. 51–56 e profili a p. 56.
+
+Al posto di Malefatte, Taglia e Sbraco resta la **conseguenza in società** (i birri, le porte che
+si chiudono, chi riconosce la faccia), con le pagine (Sbraco p. 42, Malefatte p. 47) nel riquadro.
+
 Le altre due strade restano possibili per libri futuri: **licenza** (si chiede ad Acheron e il
 testo resta quasi com'è) e **regole nostre** (meccaniche inventate da noi al posto di quelle
 riservate). Finché `strada:` non è scritto in `kdp/meta.yaml`, si impagina solo una **prova**:
@@ -54,7 +95,7 @@ niente metadati per la vendita e niente file da caricare.
 Con le strade `5e` e `regole-nostre`, si parte da un elenco misurato, non da una lettura:
 
 ```bash
-grep -n -i -E "brancalonia|acheron|regno di taglia|penumbria|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian" <slug>.md
+grep -n -i -E "brancalonia|acheron|regno di taglia|penumbria|malefatt|taglia|cricca|rissa|sbraco|covo|condottiero|gransold|manuale di ambientazione|morgante|malebranche|marionett|benandante|miracolar|scaramant|fandonic|draconian|volgare|dotat|ciarpame|emeritic|equitaglia|regi registri|volturnia|apollonia|zaffiro|fischia|sprucida|versuvio|onorata|cupola|crimini|due scille|nicolone|zitellona|gul[oi]|malombra|corvoragn|beccamort|macaronicon|bestiario" <slug>.md
 ```
 
 Ogni riga diventa una voce di `kdp/differenze.md` con: dove sta, che cosa c'è, che cosa la
